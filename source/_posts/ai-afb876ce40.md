@@ -1,6 +1,6 @@
 ---
 title: "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类"
-date: 2026-11-28 11:38:40
+date: 2026-11-29 10:44:21
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "Anthropic 正经历成立以来一个颇为微妙的时刻。 一边是创下历史纪录的 IPO，七位联合创始人按照发行安排出售股份；另一边，公司股价接连下跌，跌破发行价，开发者社区对 Claude 使用额度、产"
 source_url: "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-11-27　|　采集：2026-11-28 11:38:40
+> 来源：InfoQ 中文　|　原发布：2026-11-27　|　采集：2026-11-29 10:44:21
 
 ## 正文
 

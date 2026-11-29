@@ -1,6 +1,6 @@
 ---
 title: "给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打"
-date: 2026-11-28 11:38:40
+date: 2026-11-29 10:44:21
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "JioHotstar 评估了六种帮助 AI 编码智能体理解大型代码库的方案(https://blog.hotstar.com/what-we-learned-from-benchmarking-kno"
 source_url: "https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-11-27　|　采集：2026-11-28 11:38:40
+> 来源：InfoQ 中文　|　原发布：2026-11-27　|　采集：2026-11-29 10:44:21
 
 ## 正文
 

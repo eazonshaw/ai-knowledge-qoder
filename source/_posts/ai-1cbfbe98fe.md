@@ -1,6 +1,6 @@
 ---
 title: "华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力"
-date: 2026-11-28 11:38:40
+date: 2026-11-29 10:44:21
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及"
 source_url: "https://www.infoq.cn/article/SfAOlgtjHYikEQUKrRVT?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-11-28　|　采集：2026-11-28 11:38:40
+> 来源：InfoQ 中文　|　原发布：2026-11-28　|　采集：2026-11-29 10:44:21
 
 ## 正文
 
