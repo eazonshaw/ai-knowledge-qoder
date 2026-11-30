@@ -1,6 +1,6 @@
 ---
 title: "Datadog 将生产环境实验能力引入 AI 智能体可观测性"
-date: 2026-11-29 10:44:21
+date: 2026-11-30 11:01:45
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "Datadog(https://www.datadoghq.com/) 正在扩展其 Agent Observability 平台(https://www.datadoghq.com/products/"
 source_url: "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-11-29　|　采集：2026-11-29 10:44:21
+> 来源：InfoQ 中文　|　原发布：2026-11-29　|　采集：2026-11-30 11:01:45
 
 ## 正文
 
