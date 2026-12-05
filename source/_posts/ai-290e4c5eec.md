@@ -1,6 +1,6 @@
 ---
 title: "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案"
-date: 2026-12-04 18:51:59
+date: 2026-12-05 11:13:27
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "当 AI Agent 开始进入企业的研发、运维和安全流程，一个新的问题逐渐浮现：系统运行正常，不代表 Agent 完成了正确的任务；工具调用没有报错，也不意味着最终结果符合业务预期。 传统可观测平台主"
 source_url: "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-04　|　采集：2026-12-04 18:51:59
+> 来源：InfoQ 中文　|　原发布：2026-12-04　|　采集：2026-12-05 11:13:27
 
 ## 正文
 
