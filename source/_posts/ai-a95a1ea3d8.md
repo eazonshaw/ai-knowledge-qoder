@@ -1,6 +1,6 @@
 ---
 title: "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验"
-date: 2026-12-05 11:13:27
+date: 2026-12-06 10:53:25
 categories:
   - AI 新闻
   - OSChina 资讯
@@ -10,7 +10,7 @@ tags:
 excerpt: "phimint v0.16.0 已发布（2026-12-04）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代"
 source_url: "https://www.oschina.net/news/504071"
 ---
-> 来源：OSChina 资讯　|　原发布：2026-12-04T10:25:37.000Z　|　采集：2026-12-05 11:13:27
+> 来源：OSChina 资讯　|　原发布：2026-12-04T10:25:37.000Z　|　采集：2026-12-06 10:53:25
 
 ## 正文
 

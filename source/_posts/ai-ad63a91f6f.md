@@ -1,6 +1,6 @@
 ---
 title: "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags"
-date: 2026-12-05 11:13:27
+date: 2026-12-06 10:53:25
 categories:
   - AI 新闻
   - InfoQ (EN)
@@ -10,7 +10,7 @@ tags:
 excerpt: "Uber has used AutoClean, an agentic system for removing stale feature flag code(https://www.uber.com"
 source_url: "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
 ---
-> 来源：InfoQ (EN)　|　原发布：2026-12-04T14:33:00.000Z　|　采集：2026-12-05 11:13:27
+> 来源：InfoQ (EN)　|　原发布：2026-12-04T14:33:00.000Z　|　采集：2026-12-06 10:53:25
 
 ## 正文
 
