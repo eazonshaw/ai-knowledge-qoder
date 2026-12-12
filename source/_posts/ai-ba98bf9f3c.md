@@ -1,6 +1,6 @@
 ---
 title: "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京"
-date: 2026-12-11 19:15:56
+date: 2026-12-12 19:37:55
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及"
 source_url: "https://www.infoq.cn/article/DDXqFAMWS2BhDqhbMax7?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-11　|　采集：2026-12-11 19:15:56
+> 来源：InfoQ 中文　|　原发布：2026-12-11　|　采集：2026-12-12 19:37:55
 
 ## 正文
 

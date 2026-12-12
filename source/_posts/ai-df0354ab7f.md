@@ -1,6 +1,6 @@
 ---
 title: "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling"
-date: 2026-12-11 19:15:56
+date: 2026-12-12 19:37:55
 categories:
   - AI 新闻
   - InfoQ (EN)
@@ -10,7 +10,7 @@ tags:
 excerpt: "Transcript Orson Peters: I work at Polars. I've worked on several sorting algorithms, hashing algori"
 source_url: "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
 ---
-> 来源：InfoQ (EN)　|　原发布：2026-12-11T11:00:00.000Z　|　采集：2026-12-11 19:15:56
+> 来源：InfoQ (EN)　|　原发布：2026-12-11T11:00:00.000Z　|　采集：2026-12-12 19:37:55
 
 ## 正文
 
