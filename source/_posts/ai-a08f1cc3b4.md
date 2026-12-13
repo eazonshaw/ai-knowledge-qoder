@@ -1,6 +1,6 @@
 ---
 title: "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again"
-date: 2026-12-12 19:37:55
+date: 2026-12-13 17:21:53
 categories:
   - AI 新闻
   - InfoQ (EN)
@@ -10,7 +10,7 @@ tags:
 excerpt: "For the first time in C++ history, the C++ 26 draft, finalized last March(https://www.infoq.com/news"
 source_url: "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
 ---
-> 来源：InfoQ (EN)　|　原发布：2026-12-11T22:00:00.000Z　|　采集：2026-12-12 19:37:55
+> 来源：InfoQ (EN)　|　原发布：2026-12-11T22:00:00.000Z　|　采集：2026-12-13 17:21:53
 
 ## 正文
 

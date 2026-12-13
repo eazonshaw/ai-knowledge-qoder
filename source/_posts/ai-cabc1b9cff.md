@@ -1,6 +1,6 @@
 ---
 title: "Cloudsmith Launches AI Skills Registry for Agent Skills Governance"
-date: 2026-12-12 19:37:55
+date: 2026-12-13 17:21:53
 categories:
   - AI 新闻
   - InfoQ (EN)
@@ -10,7 +10,7 @@ tags:
 excerpt: "At November KubeCon, Cloudsmith announced(https://cloudsmith.com/company/press/ai-skills-registry) a"
 source_url: "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
 ---
-> 来源：InfoQ (EN)　|　原发布：2026-12-12T09:30:00.000Z　|　采集：2026-12-12 19:37:55
+> 来源：InfoQ (EN)　|　原发布：2026-12-12T09:30:00.000Z　|　采集：2026-12-13 17:21:53
 
 ## 正文
 

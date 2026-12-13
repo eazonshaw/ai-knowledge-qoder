@@ -1,6 +1,6 @@
 ---
 title: "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验"
-date: 2026-12-12 19:37:55
+date: 2026-12-13 17:21:53
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "过去两年，我们见过太多企业 AI 项目的相似剧本：业务侧拿着长长的需求清单找到技术团队，排期、开发、联调、反复修改，等 Agent 好不容易上线，业务场景已经发生变化，最终沦为一次性的演示 Demo。"
 source_url: "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-11　|　采集：2026-12-12 19:37:55
+> 来源：InfoQ 中文　|　原发布：2026-12-11　|　采集：2026-12-13 17:21:53
 
 ## 正文
 
