@@ -1,6 +1,6 @@
 ---
 title: "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型"
-date: 2026-12-16 17:39:44
+date: 2026-12-17 09:59:12
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "亚马逊(https://www.aboutamazon.com/)近期发布了开放权重的智能体推理模型 Ergo(http://www.aboutamazon.com/amazon-ergo)。Ergo"
 source_url: "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-16　|　采集：2026-12-16 17:39:44
+> 来源：InfoQ 中文　|　原发布：2026-12-16　|　采集：2026-12-17 09:59:12
 
 ## 正文
 
