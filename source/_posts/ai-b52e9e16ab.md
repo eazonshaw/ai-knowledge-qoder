@@ -1,6 +1,6 @@
 ---
 title: "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法"
-date: 2026-12-18 09:05:21
+date: 2026-12-19 08:58:02
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "12 月 17 日，由飞书和豆包工作举办的 2026 AI 先锋大赛总决赛在上海世博中心举行。来自 9 个行业赛道和 1 个海外赛道的十支队伍，带来了各自在工作中用 AI 解决的难题。经过十组竞演，南"
 source_url: "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-17　|　采集：2026-12-18 09:05:21
+> 来源：InfoQ 中文　|　原发布：2026-12-17　|　采集：2026-12-19 08:58:02
 
 ## 正文
 

@@ -1,6 +1,6 @@
 ---
 title: "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？"
-date: 2026-12-18 09:05:21
+date: 2026-12-19 08:58:02
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "12 月 16 日，在上海举行的火山引擎 FORCE 原动力大会上，字节跳动 CEO 梁汝波披露了一组最新数据：上线不到四个月，豆包工作的日活跃用户已突破 1200 万，飞书与豆包工作的企业客户年度经"
 source_url: "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-17　|　采集：2026-12-18 09:05:21
+> 来源：InfoQ 中文　|　原发布：2026-12-17　|　采集：2026-12-19 08:58:02
 
 ## 正文
 
