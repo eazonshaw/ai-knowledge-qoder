@@ -1,6 +1,6 @@
 ---
 title: "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production"
-date: 2026-12-19 08:58:02
+date: 2026-12-20 08:17:59
 categories:
   - AI 新闻
   - InfoQ (EN)
@@ -10,7 +10,7 @@ tags:
 excerpt: "At QCon AI New York 2026(https://newyork.qcon.ai/), Nancy Wang(https://newyork.qcon.ai/speakers/nanc"
 source_url: "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
 ---
-> 来源：InfoQ (EN)　|　原发布：2026-12-18T16:18:00.000Z　|　采集：2026-12-19 08:58:02
+> 来源：InfoQ (EN)　|　原发布：2026-12-18T16:18:00.000Z　|　采集：2026-12-20 08:17:59
 
 ## 正文
 

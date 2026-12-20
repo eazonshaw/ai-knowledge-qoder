@@ -1,6 +1,6 @@
 ---
 title: "Presentation: Use<’lifetimes> For<’what>"
-date: 2026-12-19 08:58:02
+date: 2026-12-20 08:17:59
 categories:
   - AI 新闻
   - InfoQ (EN)
@@ -10,7 +10,7 @@ tags:
 excerpt: "Transcript Ethan Brierley: My name is Ethan. I'm a senior software engineer from TrueLayer. We're a "
 source_url: "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
 ---
-> 来源：InfoQ (EN)　|　原发布：2026-12-18T11:00:00.000Z　|　采集：2026-12-19 08:58:02
+> 来源：InfoQ (EN)　|　原发布：2026-12-18T11:00:00.000Z　|　采集：2026-12-20 08:17:59
 
 ## 正文
 
