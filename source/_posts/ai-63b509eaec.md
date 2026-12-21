@@ -1,6 +1,6 @@
 ---
-title: "zblogMCP服务管家发布，让 AI 读懂你的网站"
-date: 2026-12-20 08:17:59
+title: "zblogMCP 服务管家发布，让 AI 读懂你的网站"
+date: 2026-12-21 08:51:00
 categories:
   - AI 新闻
   - OSChina 资讯
@@ -10,7 +10,7 @@ tags:
 excerpt: "MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火 基于这一协议做了 zblogMCP服务管家：装上它，支持 MCP 的 AI 客户端就能在 Api"
 source_url: "https://www.oschina.net/news/504404"
 ---
-> 来源：OSChina 资讯　|　原发布：2026-12-19T13:07:30.000Z　|　采集：2026-12-20 08:17:59
+> 来源：OSChina 资讯　|　原发布：2026-12-19T13:07:30.000Z　|　采集：2026-12-21 08:51:00
 
 ## 正文
 

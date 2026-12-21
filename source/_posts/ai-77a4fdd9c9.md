@@ -1,6 +1,6 @@
 ---
 title: "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势"
-date: 2026-12-20 08:17:59
+date: 2026-12-21 08:51:00
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "如何让 AI 投入转化为实实在在的营收增长？点击下载(https://www.infoq.cn/minibook/APpalUCSDcvjS75zsdgi \"xxx\")《GTM 领导者 AI 转型蓝图"
 source_url: "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-19　|　采集：2026-12-20 08:17:59
+> 来源：InfoQ 中文　|　原发布：2026-12-19　|　采集：2026-12-21 08:51:00
 
 ## 正文
 
