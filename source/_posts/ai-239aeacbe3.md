@@ -1,6 +1,6 @@
 ---
 title: "Anthropic，吃完了开源的饭，开始掀桌子"
-date: 2026-12-22 10:57:10
+date: 2026-12-23 09:52:44
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "12 月下旬，Anthropic 正在经历自成立以来最严峻的信任风暴。 导火索是两天之内接连引爆的两起事件：先是 12 月 18 日，Anthropic 宣布自下一代 Claude Opus 起，全面"
 source_url: "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-21　|　采集：2026-12-22 10:57:10
+> 来源：InfoQ 中文　|　原发布：2026-12-21　|　采集：2026-12-23 09:52:44
 
 ## 正文
 
