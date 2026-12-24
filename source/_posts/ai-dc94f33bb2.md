@@ -1,0 +1,56 @@
+---
+title: "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org"
+date: 2026-12-24 10:04:34
+categories:
+  - AI 新闻
+  - InfoQ (EN)
+tags:
+  - AI
+  - InfoQ (EN)
+excerpt: "Databricks has described how it runs a software factory for AI coding agents. A lead agent coordinat"
+source_url: "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+---
+> 来源：InfoQ (EN)　|　原发布：2026-12-23T22:00:00.000Z　|　采集：2026-12-24 10:04:34
+
+## 正文
+
+Databricks has described how it runs a software factory for AI coding agents. A lead agent coordinates role-based agents through a shared ticket board, while approval rules bring engineers in for decisions.
+
+Databricks engineers [Serena Ruan](https://linkedin.com/in/xinyue-ruan) and [Bryan Qiu](https://linkedin.com/in/bbqiu) presented the approach at [QCon AI New York](https://newyork.qcon.ai/presentation/newyork2026/one-agent-software-factory-scaling-ai-coding-agents-across-your-org) on 15 December. The factories run on Omnigent, Databricks' open-source meta-harness for coding agents.
+
+Each factory starts with a mandate that defines which decisions agents can take alone and which need human approval. Ruan gave an example: "For small bug fixes or small test improvements, you can just merge it. You don't need me." The lead agent hands work to long-lived agents with roles such as product manager, engineer and reviewer.
+
+The ticket board tracks dependencies and acts as the source of truth, so a restarted session can recover context from the ticket. The speakers said automations could feed Slack questions, alerts and pull requests into a factory.
+
+The speakers said the lead agent did not consistently delegate without defined roles. They may remove those roles if models improve and another approach works better.
+
+Ruan said factory agents run in sandboxes with limited MCP access. An agent that needs more consults the lead, which grants it if the request is reasonable. Factories also run under a team identity, so they do not depend on any one person's account.
+
+The speakers said the share of Databricks sessions started in cloud sandboxes grew from near 0% to over 70% in five months. Cloud agents have access to shared model credentials, MCP servers and policies. The talk also covered running agents on laptops, dev boxes and cloud sandboxes.
+
+Omnibot, a team bot built on Omnigent, triages Slack messages, reproduces bugs and opens pull requests. In the workflow described, a human approves feature requests and merges the resulting pull requests.
+
+Cost prompted the work on smart routing. Qiu said: "At Databricks, what we've seen is a 10x growth in the median AI spend since July." That increase came over five months.
+
+Smart routing v2 lets an engineer's chosen model lead a session and delegate contained tasks to cheaper sub-agents. Qiu described an A/B experiment involving around 800 engineers and said Databricks saw about 30% average savings, with users reporting no qualitative loss. He said fewer than 2% of sessions opted out and that savings reached 50% on the longest sessions.
+
+Qiu also said Databricks tested smart routing against offline benchmarks, including SWE Bench, SWE Atlas, Terminal Bench and an internal benchmark. Across these, Qiu said, quality held and sometimes improved.
+
+The speakers described codebase readiness as a bottleneck for software factories. Agents can take shortcuts that become patterns in the codebase, so teams invest in linting rules and end-to-end tests. They also described using screenshots and recordings on pull requests to help engineers review changes.
+
+During the Q&A, an audience member raised context loss in very long-running agents. The response described reliance on improvements in the underlying harnesses. The discussion also covered auto-compaction, disk-based agent memory and tickets that sessions can consult after a restart.
+
+Asked how sessions message each other, the speakers said no special agent protocol is involved. Agents use built-in tools or the same REST API as the UI and SDK, with an attribution field showing who sent each message.
+
+Qiu estimated that around 2,000 engineers use Omnigent every day, but said they didn't know the exact number. Qiu also said more than 60% of the engineering organisation used it for more than half of their sessions. The Q&A also covered a Databricks-hosted version being developed with a few customers.
+
+## About the Author
+
+#### **Mark Silvester**
+
+Show moreShow less
+
+
+---
+
+> 本文正文由程序自动抓取自公开网页/RSS，版权归原作者与来源站点所有；如有侵权请联系删除。原文出处：InfoQ (EN)（https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global）。
