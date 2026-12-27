@@ -1,6 +1,6 @@
 ---
 title: "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流"
-date: 2026-12-26 09:55:46
+date: 2026-12-27 09:06:43
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "12 月 24 日凌晨，Anthropic Claude Code 创始人 Boris Cherny 在 X 上公开了自己最新的 12 项 Claude Code 使用工作流。这条帖子迅速引发开发者关"
 source_url: "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-25　|　采集：2026-12-26 09:55:46
+> 来源：InfoQ 中文　|　原发布：2026-12-25　|　采集：2026-12-27 09:06:43
 
 ## 正文
 

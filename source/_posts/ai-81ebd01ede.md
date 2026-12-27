@@ -1,6 +1,6 @@
 ---
 title: "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订"
-date: 2026-12-26 09:55:46
+date: 2026-12-27 09:06:43
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "近日，“AIVA 生命进化日”技术发布会在上海举行。此前，AIVA ME7 在 2026 火山引擎 FORCE 原动力大会上完成了 AI 默契座舱的首秀，并作为豆包座舱助手双擎版首搭车型亮相。AIVA"
 source_url: "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-25　|　采集：2026-12-26 09:55:46
+> 来源：InfoQ 中文　|　原发布：2026-12-25　|　采集：2026-12-27 09:06:43
 
 ## 正文
 

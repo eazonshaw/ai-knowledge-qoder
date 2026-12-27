@@ -1,6 +1,6 @@
 ---
 title: "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速"
-date: 2026-12-26 09:55:46
+date: 2026-12-27 09:06:43
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "12 月 25 日，腾讯云通过官方公众号介绍与 MiniMax 在大模型研发领域的最新合作进展。 过去一年，随着 MiniMax 从 M2.5 一路迭代至 M4，其在腾讯云上单日创建的沙箱峰值已超千万"
 source_url: "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-25　|　采集：2026-12-26 09:55:46
+> 来源：InfoQ 中文　|　原发布：2026-12-25　|　采集：2026-12-27 09:06:43
 
 ## 正文
 
