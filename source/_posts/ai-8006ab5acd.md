@@ -1,6 +1,6 @@
 ---
 title: "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes"
-date: 2026-12-27 09:06:43
+date: 2026-12-28 09:50:31
 categories:
   - AI 新闻
   - InfoQ (EN)
@@ -10,7 +10,7 @@ tags:
 excerpt: "AWS has introduced two new features for Amazon EBS: Adaptive Volumes(https://aws.amazon.com/about-aw"
 source_url: "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
 ---
-> 来源：InfoQ (EN)　|　原发布：2026-12-26T05:09:00.000Z　|　采集：2026-12-27 09:06:43
+> 来源：InfoQ (EN)　|　原发布：2026-12-26T05:09:00.000Z　|　采集：2026-12-28 09:50:31
 
 ## 正文
 
