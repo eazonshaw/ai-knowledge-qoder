@@ -1,6 +1,6 @@
 ---
 title: "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡"
-date: 2027-01-01 10:19:52
+date: 2027-01-02 10:20:19
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "近期，全球范围内借助 AI 发起的网络攻击事件频发，国内也有多家企业遭遇银行账户资金被盗转的风险。 12 月 28 日，腾讯云正式面向中国内地企业推出“AI 免费安全体检计划”，限时免费开放旗下 AI"
 source_url: "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-31　|　采集：2027-01-01 10:19:52
+> 来源：InfoQ 中文　|　原发布：2026-12-31　|　采集：2027-01-02 10:20:19
 
 ## 正文
 

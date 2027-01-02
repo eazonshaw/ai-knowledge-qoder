@@ -1,6 +1,6 @@
 ---
 title: "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops"
-date: 2027-01-01 10:19:52
+date: 2027-01-02 10:20:19
 categories:
   - AI 新闻
   - InfoQ (EN)
@@ -10,7 +10,7 @@ tags:
 excerpt: "TestMu AI(https://www.testmuai.com/) has introduced TestMu Embody(https://www.testmuai.com/embody/),"
 source_url: "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
 ---
-> 来源：InfoQ (EN)　|　原发布：2026-12-31T12:00:00.000Z　|　采集：2027-01-01 10:19:52
+> 来源：InfoQ (EN)　|　原发布：2026-12-31T12:00:00.000Z　|　采集：2027-01-02 10:20:19
 
 ## 正文
 

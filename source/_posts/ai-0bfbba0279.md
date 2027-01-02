@@ -1,6 +1,6 @@
 ---
 title: "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能"
-date: 2027-01-01 10:19:52
+date: 2027-01-02 10:20:19
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "groundcover 于 11 月 19 日发布了 Investigations(https://www.groundcover.com/news/groundcover-launches-inve"
 source_url: "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-31　|　采集：2027-01-01 10:19:52
+> 来源：InfoQ 中文　|　原发布：2026-12-31　|　采集：2027-01-02 10:20:19
 
 ## 正文
 

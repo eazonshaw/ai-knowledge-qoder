@@ -1,6 +1,6 @@
 ---
 title: "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia"
-date: 2027-01-01 10:19:52
+date: 2027-01-02 10:20:19
 categories:
   - AI 新闻
   - InfoQ 中文
@@ -10,7 +10,7 @@ tags:
 excerpt: "OpenJDK 甲骨文发布了 2026 年 12 月的“关键安全补丁更新公告(https://www.oracle.com/security-alerts/cspudec2026.html)”（CSP"
 source_url: "https://www.infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz?utm_source=rss&utm_medium=article"
 ---
-> 来源：InfoQ 中文　|　原发布：2026-12-31　|　采集：2027-01-01 10:19:52
+> 来源：InfoQ 中文　|　原发布：2026-12-31　|　采集：2027-01-02 10:20:19
 
 ## 正文
 
